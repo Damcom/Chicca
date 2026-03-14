@@ -14,4 +14,5 @@ framework:
   libraries:
     - name: sap.m
     - name: sap.ui.core
+    - name: sap.ui.support
     - name: themelib_sap_horizon
