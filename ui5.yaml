@@ -18,7 +18,7 @@ server:
     - name: fiori-tools-appreload
       afterMiddleware: compression
       configuration:
-        port: 35729
+        port: 8081
         path: webapp
         delay: 300
     - name: fiori-tools-preview
@@ -26,3 +26,10 @@ server:
       configuration:
         flp:
           theme: sap_horizon
+framework:
+  name: SAPUI5
+  version: "1.145.0"
+  libraries:
+    - name: sap.m
+    - name: sap.ui.core
+    - name: themelib_sap_horizon
